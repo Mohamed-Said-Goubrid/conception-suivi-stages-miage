@@ -1,41 +1,31 @@
-# Suivi des stages et de l’alternance — Master MIAGE
+# Suivi des stages et de l’alternance — MIAGE
 
-## Explorer le projet
+Le sujet porte sur le suivi des stages et de l’alternance du Master MIAGE à l’UPJV. En binôme, nous avons étudié le fonctionnement actuel et proposé une maquette de plateforme de suivi.
 
-[Ouvrir le parcours interactif et la galerie des diagrammes](https://mohamed-said-goubrid.github.io/conception-suivi-stages-miage/)
+## Voir le projet
 
-Le parcours guidé illustre la planification d’une visite et la validation d’un compte rendu avec des données fictives. La maquette Figma et les documents de conception sont aussi accessibles depuis cette page.
+[**Parcourir l’exemple de visite et les diagrammes**](https://mohamed-said-goubrid.github.io/conception-suivi-stages-miage/)
 
+Le parcours en ligne illustre la planification d’une visite et la validation d’un compte rendu avec des données fictives.
 
-Étude de conception d’une plateforme web de suivi des projets professionnels du Master MIAGE à l’UPJV. Le projet a été réalisé en binôme dans le cadre de l’UE Analyse et conception des systèmes d’information.
+- [Maquette Figma](https://www.figma.com/design/ab5eO53SKaFXF39WnEBrLy/MIAGE-Suivi-Pro-%C2%B7-Visites-et-CRV-%E2%80%94-Prototype?node-id=0-1&t=WKuOXGpLRdymgrVG-1) — l’accès dépend du partage du fichier.
+- [Analyse préliminaire](./documents/analyse-preliminaire.pdf) — le contexte, les acteurs et les besoins.
+- [Cahier des charges](./documents/cahier-des-charges.pdf) — les fonctionnalités et la maquette.
 
-## Contexte et objectif
+Les numéros étudiants sont masqués sur les couvertures des PDF publics.
 
-Le suivi des périodes en entreprise mobilise plusieurs acteurs et s’appuie sur des outils dispersés. L’étude analyse le fonctionnement existant et propose une plateforme réunissant le suivi administratif et pédagogique des stages et de l’alternance.
+## Notre démarche
 
-Les acteurs étudiés comprennent les étudiants, les tuteurs universitaires, les maîtres de stage, les responsables de stages et d’alternance, les responsables d’année et les administrateurs.
+1. Nous avons relevé les besoins des étudiants, des tuteurs et des responsables de la formation.
+2. Nous avons étudié les outils et les échanges utilisés pour suivre les périodes en entreprise.
+3. Nous avons décrit les fonctionnalités de la plateforme proposée.
+4. Nous avons préparé les diagrammes UML et la maquette Figma.
 
-## Démarche
-
-1. Recueillir les informations sur l’existant et les besoins des acteurs.
-2. Repérer les difficultés liées aux outils et aux échanges actuels.
-3. Définir les fonctionnalités et les processus du système cible.
-4. Modéliser les interactions avec des diagrammes de contexte, de cas d’utilisation, d’activité, de séquence et d’états.
-5. Formaliser les exigences dans le cahier des charges et réaliser une maquette fonctionnelle.
-
-## Documents principaux
-
-- [Analyse préliminaire de l’existant et du besoin](./documents/analyse-preliminaire.pdf) — contexte, acteurs, processus et besoins.
-- [Cahier des charges](./documents/cahier-des-charges.pdf) — périmètre, exigences, fonctionnalités et maquette.
-- [Maquette Figma](https://www.figma.com/design/ab5eO53SKaFXF39WnEBrLy/MIAGE-Suivi-Pro-%C2%B7-Visites-et-CRV-%E2%80%94-Prototype?node-id=0-1&t=WKuOXGpLRdymgrVG-1) — l’accès dépend des autorisations de partage du fichier Figma.
-
-Les documents originaux sont conservés dans le dépôt privé.
-
-## Architecture fonctionnelle
+## Diagrammes
 
 ![Architecture fonctionnelle](./diagrammes/architecture-fonctionnelle.png)
 
-## Ensemble des diagrammes
+Les images ci-dessous détaillent les processus étudiés et les échanges entre les acteurs.
 
 - [Cartographie des fonctionnalités et sous-packages](./diagrammes/cartographie-fonctionnalites.png)
 - [Activité de déclaration d’une rupture](./diagrammes/da-2-du-s-s-1.png)
@@ -56,10 +46,3 @@ Les documents originaux sont conservés dans le dépôt privé.
 - [Séquence du suivi et de la validation dans l’existant](./diagrammes/diagramme-de-sequence-concernant-le-suivi-et-la-validation-de-crv-sur-myforma-sup-existant.png)
 - [Séquence de la visite et du CRV partagé](./diagrammes/diagramme-de-sequence-sur-la-visite-et-la-validation-du-crv-partage.jpeg)
 - [Contexte dynamique](./diagrammes/diagramme-contexte-dynamique-2-1-4.png)
-- [Architecture fonctionnelle des sous-systèmes](./diagrammes/architecture-fonctionnelle.png)
-
-## Compétences mobilisées
-
-Analyse des besoins · Conception de systèmes d’information · Modélisation UML · Documentation fonctionnelle · Prototypage Figma
-
-Le dépôt présente les livrables d’une étude de conception.
