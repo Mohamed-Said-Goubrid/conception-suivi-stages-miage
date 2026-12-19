@@ -1,5 +1,12 @@
 # Suivi des stages et de l’alternance — Master MIAGE
 
+## Explorer le projet
+
+[Ouvrir le parcours interactif et la galerie des diagrammes](https://mohamed-said-goubrid.github.io/conception-suivi-stages-miage/)
+
+Le parcours guidé illustre la planification d’une visite et la validation d’un compte rendu avec des données fictives. La maquette Figma et les documents de conception sont aussi accessibles depuis cette page.
+
+
 Étude de conception d’une plateforme web de suivi des projets professionnels du Master MIAGE à l’UPJV. Le projet a été réalisé en binôme dans le cadre de l’UE Analyse et conception des systèmes d’information.
 
 ## Contexte et objectif

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suivi des stages MIAGE — Parcours et livrables</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Analyse et conception des systèmes d’information · UPJV</p>
+      <h1>Suivi des stages et de l’alternance</h1>
+      <p>Explorez le parcours de visite, les diagrammes et les documents de conception du projet MIAGE.</p>
+      <div class="links">
+        <a class="primary" href="https://www.figma.com/design/ab5eO53SKaFXF39WnEBrLy/MIAGE-Suivi-Pro-%C2%B7-Visites-et-CRV-%E2%80%94-Prototype?node-id=0-1&amp;t=WKuOXGpLRdymgrVG-1">Ouvrir la maquette Figma</a>
+        <a href="https://github.com/Mohamed-Said-Goubrid/conception-suivi-stages-miage">Voir le dépôt GitHub</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="notice">Ce parcours guidé illustre le fonctionnement étudié avec des données fictives. Les livrables de conception restent disponibles ci-dessous.</p>
+    <section class="panel" aria-labelledby="flow-title">
+      <p class="eyebrow">Parcours guidé</p>
+      <h2 id="flow-title">De la visite au compte rendu</h2>
+      <p id="step-label" role="status" aria-live="polite"></p>
+      <div id="step-one">
+        <label for="visit-date">Date de la visite</label>
+        <input id="visit-date" type="date" required>
+      </div>
+      <div id="step-two" hidden>
+        <label for="report">Compte rendu de la visite</label>
+        <textarea id="report" rows="4" maxlength="500" required placeholder="Exemple de compte rendu fictif"></textarea>
+      </div>
+      <div id="step-three" hidden>
+        <h3>Vérification du compte rendu</h3>
+        <p id="summary"></p>
+      </div>
+      <div id="step-done" hidden>
+        <h3>Compte rendu validé</h3>
+        <p>Le parcours de démonstration est terminé.</p>
+      </div>
+      <div class="actions">
+        <button id="back" class="quiet" type="button" hidden>Retour</button>
+        <button id="next" type="button">Planifier la visite</button>
+      </div>
+    </section>
+    <section class="panel" aria-labelledby="docs-title">
+      <p class="eyebrow">Documents</p>
+      <h2 id="docs-title">Dossier de conception</h2>
+      <div class="links">
+        <a href="./documents/analyse-preliminaire.pdf">Analyse préliminaire</a>
+        <a href="./documents/cahier-des-charges.pdf">Cahier des charges</a>
+      </div>
+    </section>
+    <section class="panel" aria-labelledby="diagram-title">
+      <p class="eyebrow">Modélisation</p>
+      <h2 id="diagram-title">Galerie des diagrammes</h2>
+      <label for="diagram">Choisir un diagramme</label>
+      <select id="diagram"></select>
+      <figure>
+        <a id="zoom" target="_blank" rel="noopener"><img id="diagram-image" alt=""></a>
+        <figcaption id="caption"></figcaption>
+      </figure>
+      <div class="actions">
+        <button id="previous-diagram" class="quiet" type="button">Précédent</button>
+        <button id="next-diagram" type="button">Suivant</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
