@@ -29,7 +29,7 @@ Les acteurs étudiés comprennent les étudiants, les tuteurs universitaires, le
 - [Cahier des charges](./documents/cahier-des-charges.pdf) — périmètre, exigences, fonctionnalités et maquette.
 - [Maquette Figma](https://www.figma.com/design/ab5eO53SKaFXF39WnEBrLy/MIAGE-Suivi-Pro-%C2%B7-Visites-et-CRV-%E2%80%94-Prototype?node-id=0-1&t=WKuOXGpLRdymgrVG-1) — l’accès dépend des autorisations de partage du fichier Figma.
 
-Les copies publiques des PDF masquent les numéros étudiants des couvertures. Les documents originaux sont conservés dans le dépôt privé.
+Les documents originaux sont conservés dans le dépôt privé.
 
 ## Architecture fonctionnelle
 
