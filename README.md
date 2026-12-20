@@ -2,27 +2,49 @@
 
 ![Aperçu de MIAGE Suivi Pro](./assets/apercu-miage-suivi-pro.png)
 
-Le sujet porte sur le suivi des stages et de l’alternance du Master MIAGE à l’UPJV. En binôme, nous avons étudié le fonctionnement actuel et proposé une maquette de plateforme de suivi.
+## Le projet
 
-## Voir le projet
+Nous avons étudié en binôme le suivi des stages et de l’alternance du Master MIAGE à l’UPJV. Le travail porte sur les besoins des étudiants, des tuteurs et des responsables de la formation, puis sur la conception d’une plateforme de suivi.
 
-[**Parcourir l’exemple de visite et les diagrammes**](https://mohamed-said-goubrid.github.io/conception-suivi-stages-miage/)
+## Ce que nous avons étudié
 
-Le parcours en ligne illustre la planification d’une visite et la validation d’un compte rendu avec des données fictives.
+- La planification des visites entre l’université et l’entreprise.
+- La rédaction et la validation des comptes rendus de visite.
+- Le dépôt et le suivi des comptes rendus d’activité.
+- Le suivi des projets professionnels, des affectations et des situations de rupture.
 
-- [Maquette Figma](https://www.figma.com/design/ab5eO53SKaFXF39WnEBrLy/MIAGE-Suivi-Pro-%C2%B7-Visites-et-CRV-%E2%80%94-Prototype?node-id=0-1&t=WKuOXGpLRdymgrVG-1) — l’accès dépend du partage du fichier.
-- [Analyse préliminaire](./documents/analyse-preliminaire.pdf) — le contexte, les acteurs et les besoins.
-- [Cahier des charges](./documents/cahier-des-charges.pdf) — les fonctionnalités et la maquette.
+## Exemple de parcours
 
-Les numéros étudiants sont masqués sur les couvertures des PDF publics.
+Dans le parcours proposé, une visite est planifiée, puis un compte rendu est rédigé et validé par les personnes concernées. Le scénario en ligne illustre ces étapes avec des données fictives.
 
 ## Notre démarche
 
-1. Nous avons relevé les besoins des étudiants, des tuteurs et des responsables de la formation.
-2. Nous avons étudié les outils et les échanges utilisés pour suivre les périodes en entreprise.
-3. Nous avons décrit les fonctionnalités de la plateforme proposée.
-4. Nous avons préparé les diagrammes UML et la maquette Figma.
+1. Nous avons relevé les besoins des acteurs et étudié les échanges existants.
+2. Nous avons décrit les fonctionnalités attendues dans le cahier des charges.
+3. Nous avons réalisé des diagrammes UML pour représenter les activités, les cas d’utilisation et les échanges.
+4. Nous avons préparé une maquette Figma pour illustrer le parcours proposé.
 
+Le projet présente une étude de conception et une maquette. Les documents permettent de comprendre les choix faits pendant l’étude.
+
+## Voir le parcours
+
+[Parcourir l’exemple de visite et les diagrammes](https://mohamed-said-goubrid.github.io/conception-suivi-stages-miage/)
+
+La page montre un exemple de planification de visite et de validation d’un compte rendu avec des données fictives. Elle sert à illustrer le parcours étudié.
+
+## Documents
+
+- [Maquette Figma](https://www.figma.com/design/ab5eO53SKaFXF39WnEBrLy/MIAGE-Suivi-Pro-%C2%B7-Visites-et-CRV-%E2%80%94-Prototype?node-id=0-1&t=WKuOXGpLRdymgrVG-1) — l’accès dépend du partage du fichier.
+- [Analyse préliminaire](./documents/analyse-preliminaire.pdf) — contexte, acteurs et besoins.
+- [Cahier des charges](./documents/cahier-des-charges.pdf) — fonctionnalités et maquette.
+
+Les numéros étudiants sont masqués sur les couvertures des PDF publics.
+
+## Organisation du dépôt
+
+- `documents/` rassemble les documents de l’étude.
+- `diagrammes/` contient les schémas UML.
+- `docs/` contient la page de présentation et le parcours de démonstration.
 ## Diagrammes
 
 ![Architecture fonctionnelle](./diagrammes/architecture-fonctionnelle.png)
