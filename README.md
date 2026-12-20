@@ -36,7 +36,7 @@ La page montre un exemple de planification de visite et de validation d’un com
 
 Cette vidéo montre l’utilisation de la maquette MIAGE Suivi Pro.
 
-[Regarder la vidéo](./scenario_maquette.mp4) · [Télécharger la vidéo](./scenario_maquette.mp4?raw=1)
+[Regarder la vidéo dans le navigateur](https://mohamed-said-goubrid.github.io/conception-suivi-stages-miage/#video-maquette) · [Télécharger l’original](./scenario_maquette.mp4?raw=1)
 
 ## Documents
 
