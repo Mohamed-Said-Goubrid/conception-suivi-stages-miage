@@ -1,5 +1,7 @@
 # Suivi des stages et de l’alternance — MIAGE
 
+![Schéma du suivi des stages et de l’alternance](./assets/visuel-projet.svg)
+
 Le sujet porte sur le suivi des stages et de l’alternance du Master MIAGE à l’UPJV. En binôme, nous avons étudié le fonctionnement actuel et proposé une maquette de plateforme de suivi.
 
 ## Voir le projet

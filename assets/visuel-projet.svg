@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="stage-title stage-desc">
+  <title id="stage-title">Suivi des stages MIAGE</title>
+  <desc id="stage-desc">Parcours illustré de la planification d’une visite au compte rendu.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#123d42"/><stop offset="1" stop-color="#142a3b"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="460" rx="26" fill="url(#background)"/>
+  <rect width="1200" height="460" rx="26" fill="url(#grid)"/>
+  <circle cx="1120" cy="22" r="175" fill="none" stroke="#87e6c6" stroke-opacity=".13" stroke-width="2"/>
+  <circle cx="1120" cy="22" r="140" fill="none" stroke="#87e6c6" stroke-opacity=".13" stroke-width="2"/>
+  <g font-family="Segoe UI, Arial, sans-serif">    <rect x="57" y="58" width="152" height="29" rx="14.5" fill="#87e6c6" fill-opacity=".15" stroke="#87e6c6" stroke-opacity=".55"/>
+    <text x="74" y="78" fill="#a5efd4" font-size="13" font-weight="700" letter-spacing="1.5">PROJET MIAGE</text>
+    <text x="57" y="166" fill="#fff" font-size="42" font-weight="700">Suivi des stages</text>
+    <text x="58" y="207" fill="#e1f3eb" font-size="27">et de l’alternance</text>
+    <path d="M58 249H350" stroke="#87e6c6" stroke-width="3" stroke-linecap="round"/>
+    <text x="58" y="288" fill="#b9d5d3" font-size="19">Conception d’une plateforme</text>
+    <text x="58" y="315" fill="#b9d5d3" font-size="19">de suivi universitaire</text>
+    <g transform="translate(420 105)">
+      <rect width="222" height="250" rx="18" fill="#20484d" stroke="#68bda6" stroke-opacity=".7"/>
+      <rect x="27" y="28" width="70" height="66" rx="8" fill="#a0e9ce" fill-opacity=".14" stroke="#9ce7cb" stroke-width="2.5"/>
+      <path d="M27 47h70M43 22v13M81 22v13" stroke="#9ce7cb" stroke-width="3" stroke-linecap="round"/>
+      <g fill="#9ce7cb"><rect x="40" y="59" width="9" height="8" rx="2"/><rect x="56" y="59" width="9" height="8" rx="2"/><rect x="72" y="59" width="9" height="8" rx="2"/><rect x="40" y="74" width="9" height="8" rx="2"/><rect x="56" y="74" width="9" height="8" rx="2"/></g>
+      <text x="26" y="156" fill="#fff" font-size="24" font-weight="700">Visite</text>
+      <text x="26" y="187" fill="#bbd9d3" font-size="18">Planification</text>
+    </g>
+    <g transform="translate(674 105)">
+      <rect width="222" height="250" rx="18" fill="#20484d" stroke="#68bda6" stroke-opacity=".7"/>
+      <path d="M30 88V38a7 7 0 0 1 7-7h48l12 12v45a7 7 0 0 1-7 7H37a7 7 0 0 1-7-7Z" fill="#a0e9ce" fill-opacity=".14" stroke="#9ce7cb" stroke-width="2.5"/>
+      <path d="M44 52h34M44 63h39M44 74h24" stroke="#9ce7cb" stroke-width="3" stroke-linecap="round"/>
+      <text x="26" y="156" fill="#fff" font-size="24" font-weight="700">Activité</text>
+      <text x="26" y="187" fill="#bbd9d3" font-size="18">Suivi du stage</text>
+    </g>
+    <g transform="translate(928 105)">
+      <rect width="222" height="250" rx="18" fill="#20484d" stroke="#68bda6" stroke-opacity=".7"/>
+      <path d="M31 94V34a5 5 0 0 1 5-5h42l18 18v47Z" fill="#a0e9ce" fill-opacity=".14" stroke="#9ce7cb" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M77 29v19h19M43 55h24M43 66h18M59 79l8 8 18-21" fill="none" stroke="#9ce7cb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="23" y="156" fill="#fff" font-size="22" font-weight="700">Compte rendu</text>
+      <text x="23" y="187" fill="#bbd9d3" font-size="18">Validation</text>
+    </g>
+    <g stroke="#87e6c6" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M647 230h20m-6-6 6 6-6 6M901 230h20m-6-6 6 6-6 6"/>
+    </g>
+  </g>
+</svg>
