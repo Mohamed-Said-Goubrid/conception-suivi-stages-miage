@@ -32,11 +32,38 @@ Le projet présente une étude de conception et une maquette. Les documents perm
 
 La page montre un exemple de planification de visite et de validation d’un compte rendu avec des données fictives. Elle sert à illustrer le parcours étudié.
 
-## Vidéo de la maquette
+## Maquette Figma et vidéo
 
-Cette vidéo montre l’utilisation de la maquette MIAGE Suivi Pro.
+Nous avons réalisé en binôme une maquette interactive de MIAGE Suivi Pro. Elle permet de parcourir les écrans et de voir comment les acteurs interviennent dans le suivi d’une visite.
 
-[Regarder la vidéo dans le navigateur](https://mohamed-said-goubrid.github.io/conception-suivi-stages-miage/#video-maquette) · [Télécharger l’original](./scenario_maquette.mp4?raw=1)
+### Pourquoi avoir choisi uniquement le sous-système 3 ?
+
+Dans le cadre des consignes du cours et de nos échanges avec l’enseignante, nous avons choisi de réaliser une maquette complète d’un seul sous-système. Nous voulions vérifier l’ergonomie des écrans sur un parcours réaliste avant de passer à la conception. Nous avons retenu le sous-système 3, consacré à la planification des visites en entreprise et aux comptes rendus de visite (CRV) partagés.
+
+Ce choix nous a permis de travailler sur un parcours complet qui fait intervenir la responsable des stages et alternances, l’étudiant, le tuteur universitaire et les maîtres de stage.
+
+Les entretiens sur MyFormaSup avaient fait ressortir plusieurs difficultés. Le lieu de la visite pouvait être confondu avec le siège social, les rendez-vous se prenaient par e-mail, le texte du CRV était figé et certaines relances arrivaient au mauvais tuteur. La maquette nous a permis de proposer des écrans adaptés à ces situations.
+
+Nous avons aussi pu illustrer des règles du cahier des charges, comme le calcul des 45 jours effectifs d’essai, la suspension des alertes quand un étudiant n’a pas encore d’entreprise, la recherche d’un créneau commun et les relances hebdomadaires. Après trois relances hebdomadaires, le CRV reste ouvert tant qu’il n’a pas été validé. Une relance manuelle reste possible.
+
+### Ce que montre la vidéo
+
+La vidéo suit un scénario d’utilisation de la maquette.
+
+1. La responsable des stages se connecte et passe d’un rôle à l’autre pour illustrer son accès multi-rôles. Elle paramètre les alertes du suivi.
+2. Les acteurs indiquent leurs disponibilités dans le calendrier pour planifier la visite. La démonstration montre aussi ce qui se passe lorsqu’aucun créneau commun n’est trouvé.
+3. Le tuteur universitaire prépare le compte rendu de visite. Les participants concernés peuvent le compléter ensemble.
+4. Le CRV est validé, puis exporté au format PDF. La maquette illustre la règle d’une seule validation par type de tuteur présent.
+
+Les écrans montrent les conséquences des actions sur les autres profils à partir d’un jeu de données de démonstration.
+
+### Essayer la maquette
+
+- [Ouvrir le prototype interactif dans Figma](https://www.figma.com/proto/ab5eO53SKaFXF39WnEBrLy/MIAGE-Suivi-Pro-%C2%B7-Visites-et-CRV-%E2%80%94-Prototype?node-id=0-1&t=cDdXs6rJQty44w7x-1) — choisir un profil depuis l’écran d’accueil pour parcourir les étapes.
+- [Regarder la vidéo dans le navigateur](https://mohamed-said-goubrid.github.io/conception-suivi-stages-miage/#video-maquette)
+- [Télécharger la vidéo originale](./scenario_maquette.mp4?raw=1)
+
+Dans Figma, les raccourcis en bas du menu permettent de simuler une semaine supplémentaire ou de réinitialiser la démonstration.
 
 ## Documents
 
