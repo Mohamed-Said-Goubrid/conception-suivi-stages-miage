@@ -32,6 +32,12 @@ Le projet présente une étude de conception et une maquette. Les documents perm
 
 La page montre un exemple de planification de visite et de validation d’un compte rendu avec des données fictives. Elle sert à illustrer le parcours étudié.
 
+## Vidéo de la maquette
+
+Cette vidéo montre l’utilisation de la maquette MIAGE Suivi Pro.
+
+[Regarder la vidéo](./scenario_maquette.mp4) · [Télécharger la vidéo](./scenario_maquette.mp4?raw=1)
+
 ## Documents
 
 - [Maquette Figma](https://www.figma.com/design/ab5eO53SKaFXF39WnEBrLy/MIAGE-Suivi-Pro-%C2%B7-Visites-et-CRV-%E2%80%94-Prototype?node-id=0-1&t=WKuOXGpLRdymgrVG-1) — l’accès dépend du partage du fichier.
