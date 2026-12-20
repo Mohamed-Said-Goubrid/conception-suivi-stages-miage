@@ -38,7 +38,6 @@ La page montre un exemple de planification de visite et de validation d’un com
 - [Analyse préliminaire](./documents/analyse-preliminaire.pdf) — contexte, acteurs et besoins.
 - [Cahier des charges](./documents/cahier-des-charges.pdf) — fonctionnalités et maquette.
 
-Les numéros étudiants sont masqués sur les couvertures des PDF publics.
 
 ## Organisation du dépôt
 
